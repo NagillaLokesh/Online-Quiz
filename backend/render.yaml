@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: quiz-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start

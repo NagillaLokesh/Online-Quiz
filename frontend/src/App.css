@@ -1,0 +1,535 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial,
+    sans-serif;
+}
+
+.ocean {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      to bottom,
+      #53d8fb,
+      #05a5d1,
+      #0077b6
+    );
+
+  overflow: hidden;
+  position: relative;
+}
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  padding: 20px 40px;
+
+  display: flex;
+
+  justify-content:
+    space-between;
+
+  align-items: center;
+
+  position: relative;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+/* HOME CARD */
+
+.home-card {
+  width: 550px;
+
+  background: white;
+
+  margin: 120px auto;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow:
+    0 10px 25px
+    rgba(
+      0,
+      0,
+      0,
+      0.2
+    );
+
+  position: relative;
+
+  z-index: 50;
+}
+
+.home-card h1 {
+  color: #0077b6;
+}
+
+.home-card p {
+  margin-top: 15px;
+}
+
+.home-card button {
+  margin-top: 20px;
+
+  border: none;
+
+  background: #00b4d8;
+
+  color: white;
+
+  padding: 12px 25px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+/* FISH */
+
+.fish {
+  position: absolute;
+  font-size: 50px;
+}
+
+.fish1 {
+  top: 100px;
+
+  animation:
+    swim1 18s linear infinite;
+}
+
+.fish2 {
+  top: 250px;
+
+  animation:
+    swim2 22s linear infinite;
+}
+
+.fish3 {
+  top: 420px;
+
+  animation:
+    swim1 25s linear infinite;
+}
+
+.fish4 {
+  top: 550px;
+
+  animation:
+    swim2 16s linear infinite;
+}
+
+@keyframes swim1 {
+  from {
+    left: -150px;
+  }
+
+  to {
+    left: 110%;
+  }
+}
+
+@keyframes swim2 {
+  from {
+    left: 110%;
+  }
+
+  to {
+    left: -150px;
+  }
+}
+
+/* BUBBLES */
+
+.bubble {
+  position: absolute;
+
+  bottom: -100px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.5
+    );
+
+  animation:
+    rise 12s infinite;
+}
+
+.b1 {
+  width: 20px;
+  height: 20px;
+  left: 10%;
+}
+
+.b2 {
+  width: 15px;
+  height: 15px;
+  left: 30%;
+}
+
+.b3 {
+  width: 25px;
+  height: 25px;
+  left: 50%;
+}
+
+.b4 {
+  width: 18px;
+  height: 18px;
+  left: 70%;
+}
+
+.b5 {
+  width: 22px;
+  height: 22px;
+  left: 90%;
+}
+
+@keyframes rise {
+  from {
+    transform:
+      translateY(0);
+  }
+
+  to {
+    transform:
+      translateY(
+        -1200px
+      );
+  }
+}
+
+/* CORAL */
+
+.coral {
+  position: absolute;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  transform:
+    translateX(-50%);
+
+  font-size: 50px;
+}
+
+.auth-card,
+.dashboard-card {
+
+  width: 450px;
+
+  background: white;
+
+  margin: 100px auto;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  position: relative;
+
+  z-index: 100;
+}
+
+.auth-card form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin-top: 20px;
+}
+
+.auth-card input {
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: 1px solid #ccc;
+}
+
+.auth-card button,
+.dashboard-card button {
+
+  padding: 12px;
+
+  border: none;
+
+  background: #0077b6;
+
+  color: white;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.home-buttons {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  margin-top: 20px;
+}
+
+.quiz-card,
+.quiz-play-card {
+
+  width: 700px;
+
+  margin: 60px auto;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  position: relative;
+
+  z-index: 100;
+}
+
+.quiz-card input,
+.quiz-card textarea {
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin-bottom: 12px;
+
+  border-radius: 8px;
+
+  border: 1px solid #ccc;
+}
+
+.question-box {
+
+  padding: 15px;
+
+  margin: 15px 0;
+
+  border: 1px solid #ddd;
+
+  border-radius: 10px;
+}
+
+.quiz-item {
+
+  background: white;
+
+  width: 600px;
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  border-radius: 15px;
+}
+
+.option-btn {
+
+  display: block;
+
+  width: 100%;
+
+  margin: 12px 0;
+
+  padding: 15px;
+
+  border: none;
+
+  background: #caf0f8;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.next-btn {
+
+  width: 100%;
+
+  margin-top: 20px;
+
+  padding: 15px;
+
+  background: #0077b6;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+}
+
+.result-card {
+
+  width: 800px;
+
+  background: white;
+
+  margin: 40px auto;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  position: relative;
+
+  z-index: 100;
+}
+
+.answer-box {
+
+  margin: 15px 0;
+
+  padding: 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 10px;
+}
+
+@media(max-width:768px){
+
+  .quiz-card,
+  .quiz-play-card,
+  .dashboard-card,
+  .auth-card,
+  .result-card {
+
+    width: 95%;
+
+    margin: 20px auto;
+  }
+
+  .navbar {
+
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+  .nav-links {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+}
+
+.quiz-list input,
+.quiz-list select {
+
+  padding: 10px;
+
+  margin: 10px;
+
+  border-radius: 8px;
+}
+
+.quiz-item button {
+
+  border: none;
+
+  background: crimson;
+
+  color: white;
+
+  padding: 6px 10px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+.quiz-item {
+
+  margin-bottom: 15px;
+}
+
+.quiz-item a {
+
+  margin-right: 10px;
+}
+
+.quiz-card {
+  width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  position: relative;
+  z-index: 100;
+}
+
+.quiz-card input,
+.quiz-card textarea,
+.quiz-card select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.question-box {
+  background: #f8f9fa;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+}
+
+.question-box h3 {
+  margin-bottom: 15px;
+}
+
+.quiz-card button {
+  padding: 12px 20px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
